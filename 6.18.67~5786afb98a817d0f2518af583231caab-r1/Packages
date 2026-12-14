@@ -34,8 +34,8 @@ URL: http://openwrt.org/
 Architecture: aarch64_generic
 Installed-Size: 266240
 Filename: base-files_1~443ec4032a_aarch64_generic.ipk
-Size: 52641
-SHA256sum: 0a5216bb267d0c36bf6303a1b89ad9c9d0132089739a349c137eb2f2b5028fdb
+Size: 52640
+SHA256sum: 15a2580b9f93cf08f98722fe5827ebf6e9217a8022c019d43a53c3819d061b7e
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -110,8 +110,8 @@ URL: https://www.dpdk.org
 Architecture: aarch64_generic
 Installed-Size: 1495040
 Filename: dpdk-tools_24.07-r1_aarch64_generic.ipk
-Size: 342937
-SHA256sum: a4414e61ccf1ca3931fc50f24054558c802654b4a2a7d466fdca395a19110439
+Size: 342875
+SHA256sum: a93be273774068880e3ba3d2634c5b4b6d4e5938ade46bff269285df443e6bb6
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -14836,8 +14836,8 @@ URL: https://www.dpdk.org
 Architecture: aarch64_generic
 Installed-Size: 19281920
 Filename: libdpdk_24.07-r1_aarch64_generic.ipk
-Size: 8237659
-SHA256sum: 0d7d74b4d09e20829c556c052169e257b697c07fd25e281572409ebcd69bb2cd
+Size: 8243861
+SHA256sum: 4fb9a408c04acec89b0a8526b5621ab5838b0def44c12272faccb821426110e8
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -14945,8 +14945,8 @@ Section: libs
 Architecture: aarch64_generic
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_aarch64_generic.ipk
-Size: 24876
-SHA256sum: 77078ec42ae9c2d71dac4bca945497dc46c16b020a59d21c1cf606a2bf98c0a5
+Size: 24868
+SHA256sum: 5159e8b3db88e4062d7e1b302983d2d1d92ec99957bfd04962e3d27218201043
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -15155,8 +15155,8 @@ URL: https://github.com/numactl/numactl
 Architecture: aarch64_generic
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_aarch64_generic.ipk
-Size: 44236
-SHA256sum: 27fc6f11287187c0cafb46737a8c8fc56ada748636c3db043c34c6c6b15200bd
+Size: 44216
+SHA256sum: 66d79baed27b51298e05b1da923e49cff8788aa4acb1ebf74ec49ccd576e9023
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
