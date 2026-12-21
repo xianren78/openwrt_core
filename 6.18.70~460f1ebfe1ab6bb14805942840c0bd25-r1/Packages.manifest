@@ -45,7 +45,7 @@ Architecture: x86_64
 Installed-Size: 276480
 Filename: base-files_1~443ec4032a_x86_64.ipk
 Size: 52744
-SHA256sum: 1e40518578d5c4083302a4191f840e585d9de65f13d5fd87d2d6a5e6c1cc0ca4
+SHA256sum: 7127afb593c5632dbd65beb4d97d4d7bd93254d87073df59248413034c910f48
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -139,14 +139,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797838599
+SourceDateEpoch: 1797849695
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 1351680
 Filename: dpdk-tools_24.07-r1_x86_64.ipk
-Size: 368962
-SHA256sum: 4e684349a1ef125a123562a5fb57e17ff2d37d1b7e2177a8d864c3ba9a6d2fae
+Size: 368932
+SHA256sum: da2292a58b0a93bc3bb74ff1d926b775058b53190323d8cddf76fab7a56f26d8
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -19800,14 +19800,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1797838599
+SourceDateEpoch: 1797849695
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 28815360
 Filename: libdpdk_24.07-r1_x86_64.ipk
-Size: 10687439
-SHA256sum: b6726d884c27f6bef8260a19f9006442de467818daee32f24b8432a30a4ea5a8
+Size: 10678221
+SHA256sum: 6b1e79fc5467f0d8aaf3c9df7cb8b6c0226bf07f49eb06e6c2749987c1b58a89
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -19934,13 +19934,13 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1797838599
+SourceDateEpoch: 1797849695
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_x86_64.ipk
-Size: 22310
-SHA256sum: b5bfbfb0bfe1c5a1f351471a5ce24f63cb0465c585f9d2341f4916197ef6573c
+Size: 22312
+SHA256sum: 3b127813d5157eb1449522f249f803dfd1287dc8c60c88140a0138e411226495
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -20119,14 +20119,14 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: utils
-SourceDateEpoch: 1797838599
+SourceDateEpoch: 1797849695
 URL: https://github.com/numactl/numactl
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_x86_64.ipk
-Size: 43453
-SHA256sum: 85cccd0c66160c99c31add32d24ce7e8c2d224e95d8ce391a2f59f48da26fc37
+Size: 43454
+SHA256sum: 14adce8396751e068caab009e3998cd95cc0f0a97359bb171dbaffa44b1bfc0e
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
