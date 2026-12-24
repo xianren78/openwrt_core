@@ -44,8 +44,8 @@ URL: http://openwrt.org/
 Architecture: x86_64
 Installed-Size: 276480
 Filename: base-files_1~443ec4032a_x86_64.ipk
-Size: 52744
-SHA256sum: 7127afb593c5632dbd65beb4d97d4d7bd93254d87073df59248413034c910f48
+Size: 52741
+SHA256sum: 9f8f87d4ad2d0058a8241ed21cae56563069614d99d88284dff6477fc895692b
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -139,14 +139,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1797849695
+SourceDateEpoch: 1798114595
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 1351680
 Filename: dpdk-tools_24.07-r1_x86_64.ipk
-Size: 368932
-SHA256sum: da2292a58b0a93bc3bb74ff1d926b775058b53190323d8cddf76fab7a56f26d8
+Size: 368899
+SHA256sum: 182f79c8cc2a68256e75631bff50265b672f06886895ae3bdbefe1521ecdc270
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -13361,6 +13361,23 @@ Size: 7365
 SHA256sum: 99ded5d18c72ea43b403e3729db07be4f67f8bbd30e50d8b24d880a7752974f8
 Description:  PPtP support
 
+Package: kmod-psnat
+Version: 6.18.70.0.7.0-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-nf-conntrack, kmod-nf-nat
+Source: feeds/base/new/openwrt-psnat/openwrt/psnat
+SourceName: psnat
+License: GPL-2.0-only
+Section: kernel
+SourceDateEpoch: 1798112524
+Architecture: x86_64
+Installed-Size: 102400
+Filename: kmod-psnat_6.18.70.0.7.0-r1_x86_64.ipk
+Size: 34231
+SHA256sum: b0075ff816027665fdda3bede6ec9ab4b577d17b652f8fc9dd292a27a4e926d8
+Description:  Policy-driven IPv4 source NAT hook supporting cross-block port pools (MAP-E),
+ dynamic masquerade (PPPoE/DHCP/bypass router), UDP Endpoint-Independent
+ Mapping (EIM), and passive TCP+UDP ECMP RTT-aware source port selection.
+
 Package: kmod-pstore
 Version: 6.18.70-r1
 Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-lib-zlib-deflate, kmod-lib-zlib-inflate
@@ -19800,14 +19817,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1797849695
+SourceDateEpoch: 1798114595
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 28815360
 Filename: libdpdk_24.07-r1_x86_64.ipk
-Size: 10678221
-SHA256sum: 6b1e79fc5467f0d8aaf3c9df7cb8b6c0226bf07f49eb06e6c2749987c1b58a89
+Size: 10687168
+SHA256sum: 6ad7f176b04437743681c25f3921718218496efa89e6345fe40786a9ee8f25ae
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -19934,13 +19951,13 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1797849695
+SourceDateEpoch: 1798114595
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_x86_64.ipk
-Size: 22312
-SHA256sum: 3b127813d5157eb1449522f249f803dfd1287dc8c60c88140a0138e411226495
+Size: 22313
+SHA256sum: 40e7f37a44cbdb927136a77f537c9b12f01066ef780b9cc3ca9dadceebf08f0e
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -20119,14 +20136,14 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: utils
-SourceDateEpoch: 1797849695
+SourceDateEpoch: 1798114595
 URL: https://github.com/numactl/numactl
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: x86_64
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_x86_64.ipk
-Size: 43454
-SHA256sum: 14adce8396751e068caab009e3998cd95cc0f0a97359bb171dbaffa44b1bfc0e
+Size: 43450
+SHA256sum: de2342cab8dec771aaf6fdae9041bb89dc33bf7bd02b56fe978b80f97dea34ff
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
