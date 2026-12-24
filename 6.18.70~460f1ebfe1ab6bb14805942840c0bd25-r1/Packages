@@ -34,8 +34,8 @@ URL: http://openwrt.org/
 Architecture: aarch64_generic
 Installed-Size: 266240
 Filename: base-files_1~443ec4032a_aarch64_generic.ipk
-Size: 52633
-SHA256sum: 6863b060712b4f1f0cf644250de8c815c2ef7ab8b03218f98cafce241f1d2fd1
+Size: 52640
+SHA256sum: 4590af3f7a5eeca4f83e56a3bc1c3842fea8662468bec945d9ceab608e9c1d67
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -110,8 +110,8 @@ URL: https://www.dpdk.org
 Architecture: aarch64_generic
 Installed-Size: 1495040
 Filename: dpdk-tools_24.07-r1_aarch64_generic.ipk
-Size: 342802
-SHA256sum: 305d6876635c501fa3dc7df04eacb5c07243ece4b4bba29e3dde66d7251217a1
+Size: 342846
+SHA256sum: 6cce787bfe9603a3b65cfd202a722e1221ac75e7bd174db105c22c4440af9218
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -9941,6 +9941,20 @@ Size: 8354
 SHA256sum: 1f2c54f6f83c8b855a10cd710cef130c3a11028fe3d05197f3b4390a08033983
 Description:  PPtP support
 
+Package: kmod-psnat
+Version: 6.18.70.0.7.0-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-nf-conntrack, kmod-nf-nat
+License: GPL-2.0-only
+Section: kernel
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: kmod-psnat_6.18.70.0.7.0-r1_aarch64_generic.ipk
+Size: 37019
+SHA256sum: 976c6ea574256d10f7d48969162a493da3f0c4d184c178f7a07355b11bd49d90
+Description:  Policy-driven IPv4 source NAT hook supporting cross-block port pools (MAP-E),
+ dynamic masquerade (PPPoE/DHCP/bypass router), UDP Endpoint-Independent
+ Mapping (EIM), and passive TCP+UDP ECMP RTT-aware source port selection.
+
 Package: kmod-pstore
 Version: 6.18.70-r1
 Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-lib-zlib-deflate, kmod-lib-zlib-inflate
@@ -14836,8 +14850,8 @@ URL: https://www.dpdk.org
 Architecture: aarch64_generic
 Installed-Size: 19281920
 Filename: libdpdk_24.07-r1_aarch64_generic.ipk
-Size: 8236548
-SHA256sum: 191b71487a1c22df0e1c5432f7410e4b18fb59bdd4f6b3a80cc27122563b6dbf
+Size: 8243925
+SHA256sum: 3a7f3492885cd7ad25f7bbfd7ecff46bca36517d31fe5a868e8322ba940a3b76
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -14945,8 +14959,8 @@ Section: libs
 Architecture: aarch64_generic
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_aarch64_generic.ipk
-Size: 24872
-SHA256sum: 14dcd103512906d3ffe34a939ca4ab30edf55018c900f6496095cb9685623112
+Size: 24866
+SHA256sum: 866fed3e496bc108420deae497614bbc84c200d85def9261684ec95b3451343f
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -15155,8 +15169,8 @@ URL: https://github.com/numactl/numactl
 Architecture: aarch64_generic
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_aarch64_generic.ipk
-Size: 44206
-SHA256sum: 735ecc9a62d09be8ad8b029c914514036983432e0e1eff71925160938c3312f4
+Size: 44216
+SHA256sum: d3c0748cee3e2cb48bcbba43abdae47c1c1b4daa1dbca0268687e8c948f81c1e
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
