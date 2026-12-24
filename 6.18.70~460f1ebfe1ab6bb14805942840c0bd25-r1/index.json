@@ -727,7 +727,7 @@
     "kmod-pps-ldisc": "6.18.70-r1",
     "kmod-pps": "6.18.70-r1",
     "kmod-pptp": "6.18.70-r1",
-    "kmod-psnat": "6.18.70.0.7.0-r1",
+    "kmod-psnat": "6.18.70.0.8.0-r1",
     "kmod-pstore": "6.18.70-r1",
     "kmod-ptp": "6.18.70-r1",
     "kmod-qcom-qmi-helpers": "6.18.70.7.0.13-r1",
