@@ -34,8 +34,8 @@ URL: http://openwrt.org/
 Architecture: x86_64
 Installed-Size: 276480
 Filename: base-files_1~443ec4032a_x86_64.ipk
-Size: 52739
-SHA256sum: cd32e9dffd831d830ad178daa0aa274bb81dfa9b30353a6c8e9355426e615b99
+Size: 52743
+SHA256sum: e8d472c8c4120cef4f808ce600924b01befe0b6bb5abdd60a0b39d878e0bc81d
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -110,8 +110,8 @@ URL: https://www.dpdk.org
 Architecture: x86_64
 Installed-Size: 1351680
 Filename: dpdk-tools_24.07-r1_x86_64.ipk
-Size: 368884
-SHA256sum: 5658c692a457604c3e458156a5730580e83afe57418f738faeab4fc1700c3569
+Size: 368936
+SHA256sum: 94eb45726324a8b63041690572c48cbfdb7cb6a4da40d769e559b7ac9c509cb1
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -9405,8 +9405,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: x86_64
 Installed-Size: 71680
 Filename: kmod-nf-nat_6.18.70-r1_x86_64.ipk
-Size: 21715
-SHA256sum: 1aeb0a5c3607dcf7e462c3695b7c62c0ef7f5e47d4281d36eba9dbf7b1dc4cec
+Size: 21827
+SHA256sum: 0fbe50413e26203278a5b9de6dc6e89c05ba325a5b226e36f340fc5f1deb4acf
 Description:  Netfilter NAT
 
 Package: kmod-nf-nathelper-extra
@@ -9634,8 +9634,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: x86_64
 Installed-Size: 655360
 Filename: kmod-nft-core_6.18.70-r1_x86_64.ipk
-Size: 189008
-SHA256sum: 1e47b3519c09ccb5060950e4720ef92c64740b7b089ca58132531bdf5f604035
+Size: 188974
+SHA256sum: 3641451c14ccde20e629d37f711c8716aa199e6aa39c8a31d346e8d43317366e
 Description:  Kernel module support for nftables
 
 Package: kmod-nft-dup-inet
@@ -9685,8 +9685,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: x86_64
 Installed-Size: 40960
 Filename: kmod-nft-nat_6.18.70-r1_x86_64.ipk
-Size: 8501
-SHA256sum: 7694263ebf2161f0ad77a71f886ccef4c6c1b56b63c7a025ed59acae968e6413
+Size: 8469
+SHA256sum: a699b785c84e0f7540f83c38461672a44659fc7b8b08f643b8a9f4cbad823d71
 Description:  Netfilter nf_tables NAT support
 
 Package: kmod-nft-netdev
@@ -10855,15 +10855,15 @@ SHA256sum: 99ded5d18c72ea43b403e3729db07be4f67f8bbd30e50d8b24d880a7752974f8
 Description:  PPtP support
 
 Package: kmod-psnat
-Version: 6.18.70.0.8.0-r1
+Version: 6.18.70.0.9.0-r1
 Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-nf-conntrack, kmod-nf-nat
 License: GPL-2.0-only
 Section: kernel
 Architecture: x86_64
 Installed-Size: 102400
-Filename: kmod-psnat_6.18.70.0.8.0-r1_x86_64.ipk
-Size: 36491
-SHA256sum: 08e1cbec6659bca5df4f9e2adcc18d9c25d975b99fdd7a4d980d17626fea69fc
+Filename: kmod-psnat_6.18.70.0.9.0-r1_x86_64.ipk
+Size: 35710
+SHA256sum: 9f76164a03a5fa9705e849b0e6090ab2241cb09ad504ed4d3aa48eb0b442c92e
 Description:  Policy-driven IPv4 source NAT hook supporting cross-block port pools (MAP-E),
  dynamic masquerade (PPPoE/DHCP/bypass router), UDP Endpoint-Independent
  Mapping (EIM), and passive TCP+UDP ECMP RTT-aware source port selection.
@@ -15779,8 +15779,8 @@ URL: https://www.dpdk.org
 Architecture: x86_64
 Installed-Size: 28815360
 Filename: libdpdk_24.07-r1_x86_64.ipk
-Size: 10685121
-SHA256sum: a5eccfb7ebc8b67d067310abe43ab3c54f6da50fd231fff5fd9af323cc9f2d01
+Size: 10670601
+SHA256sum: 9671c023a847fd4d4c2b740c97e5c2c655df1edb1f7f6eb3c4ccb00be4b787db
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -15889,7 +15889,7 @@ Architecture: x86_64
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_x86_64.ipk
 Size: 22312
-SHA256sum: fd5b1ed6f464b0625c248fa805da76d41b7425e4c93b5158cfb305eceeb7dfb7
+SHA256sum: 0b003b9bf5aeb0811d824db622ec282178cd02787352d5bf60ff073b8a5aa49e
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -16034,8 +16034,8 @@ URL: https://github.com/numactl/numactl
 Architecture: x86_64
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_x86_64.ipk
-Size: 43450
-SHA256sum: 974d9a16ef90595bc8a961d5a76ed86373d1582a34ef64d6e19dc3abbfbd99cd
+Size: 43447
+SHA256sum: ddf2f08e5824a36187891e2a5da332f3b1c5d84dc3a0321fc03a777204362897
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
