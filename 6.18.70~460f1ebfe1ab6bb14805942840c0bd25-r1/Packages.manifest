@@ -44,8 +44,8 @@ URL: http://openwrt.org/
 Architecture: aarch64_generic
 Installed-Size: 266240
 Filename: base-files_1~443ec4032a_aarch64_generic.ipk
-Size: 52637
-SHA256sum: e3ffc60c356007632a375d3d9409eb9329e00bf1d69bcf7bd259f6b5660d5c27
+Size: 52643
+SHA256sum: 603a08e3b27675614275d0548c84242891fd43ac4bd553ba7958f62a7a0879d6
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -139,14 +139,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1798164527
+SourceDateEpoch: 1798185529
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: aarch64_generic
 Installed-Size: 1495040
 Filename: dpdk-tools_24.07-r1_aarch64_generic.ipk
-Size: 342921
-SHA256sum: 557831fada83b8518ff294b4ce500509e82771b1e640f44e1232f1e41d1542eb
+Size: 342880
+SHA256sum: aa20c7b9d400cc200ab30e8c5d423a76b43766e467b0400ec8f2676e66d22f54
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -10424,6 +10424,70 @@ Size: 9447
 SHA256sum: 703fe89b25eed8417ac5fbead8bd07f0adf075b9f34d4830200a6fc67f054850
 Description:  MRF24J40 transceiver driver
 
+Package: kmod-mt76-connac
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 194560
+Filename: kmod-mt76-connac_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 67817
+SHA256sum: 22207d1ee1c4cb11e0f4dfc9207d8cc2edfbbcc45558e02733844ad4df00ff96
+Description:  MediaTek MT7615/MT79xx wireless driver common code
+
+Package: kmod-mt76-core
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 286720
+Filename: kmod-mt76-core_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 89448
+SHA256sum: 362b988c21e1be576bead772d20896924d13592d5065f1dd90139eaab8fbb95a
+Description:  MediaTek MT76xx wireless driver
+
+Package: kmod-mt76-sdio
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core, kmod-mmc
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 81920
+Filename: kmod-mt76-sdio_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 26555
+SHA256sum: bcdd8923dd1fe06d15a9a476547f4b21c1ba007274b432eaa9d5d1cc03d7b9f7
+Description:  MediaTek MT7615/MT79xx SDIO driver common code
+
+Package: kmod-mt76-usb
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-usb-core, kmod-mt76-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102400
+Filename: kmod-mt76-usb_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 31608
+SHA256sum: 8e1c1acd7e19bf7ed6a186a502760b7c5917fae98d6061e1b38ae71827c45d6d
+Description:  MediaTek MT76xx wireless driver USB support
+
 Package: kmod-mt7601u
 Version: 6.18.70.7.0.13-r1
 Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-usb-core, mt7601u-firmware
@@ -10441,6 +10505,646 @@ Filename: kmod-mt7601u_6.18.70.7.0.13-r1_aarch64_generic.ipk
 Size: 83069
 SHA256sum: 77d55d1e42fb7ce0b6ee38f5fd127ed315b088e0c6b37f4939524856abc41fb1
 Description:  MT7601U-based USB dongles Wireless Driver
+
+Package: kmod-mt7603
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 327680
+Filename: kmod-mt7603_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 134741
+SHA256sum: 7913b61b99a7704ab446a5ec9964ba62f2ee211408c4f4142985697316514bc7
+Description:  MediaTek MT7603 wireless driver
+
+Package: kmod-mt7615-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core, kmod-mt76-connac, kmod-hwmon-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 296960
+Filename: kmod-mt7615-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 95518
+SHA256sum: 3109894f37011791d8530d1500cc6982a8e5508ce18235dece8eb083fac60728
+Description:  MediaTek MT7615 wireless driver common code
+
+Package: kmod-mt7615-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7615e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 604160
+Filename: kmod-mt7615-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 552447
+SHA256sum: 7dde300a8f682043afdb39289a18207e716cf8beecd8cc36c4409763f7914b64
+Description:  MediaTek MT7615e firmware
+
+Package: kmod-mt7615e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7615-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: kmod-mt7615e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 36253
+SHA256sum: e0f9e4ed8a927ca6ac6d333ed8e7c678ed9ee4a7b43f554b488a0e6ae87ee240
+Description:  MediaTek MT7615e wireless driver
+
+Package: kmod-mt7622-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7615e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 389120
+Filename: kmod-mt7622-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 333217
+SHA256sum: eece62c0730b3aac98d13c9c9e8cae4e2873cd69268fa0cb8c2e8ce7eb206c35
+Description:  MediaTek MT7622 firmware
+
+Package: kmod-mt7663-firmware-ap
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 563200
+Filename: kmod-mt7663-firmware-ap_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 461158
+SHA256sum: 1961e59d191521acaa7ff257377cd345192e394deef8b90ead43dbecc416ac06
+Description:  MediaTek MT7663e firmware (optimized for AP)
+
+Package: kmod-mt7663-firmware-sta
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 727040
+Filename: kmod-mt7663-firmware-sta_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 565009
+SHA256sum: 0b6d1188d79fdf44308cd22345097749a1aff53daf7f025d8a1064ec6ed2c31b
+Description:  MediaTek MT7663e firmware (client mode offload)
+
+Package: kmod-mt7663-usb-sdio
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7615-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 81920
+Filename: kmod-mt7663-usb-sdio_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 28858
+SHA256sum: 10d024ffa701507914caad8a3c1989d84198dc50cd9aa8388d23d9adf37c084f
+Description:  MediaTek MT7663 USB/SDIO shared code
+
+Package: kmod-mt7663s
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-sdio, kmod-mt7615-common, kmod-mt7663-usb-sdio
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt7663s_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 29169
+SHA256sum: 9e927a9be2674fbe64f5512d6ba06ef193788770935d9690af36db3fff0c75ce
+Description:  MediaTek MT7663s wireless driver
+
+Package: kmod-mt7663u
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-usb, kmod-mt7615-common, kmod-mt7663-usb-sdio
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt7663u_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 28960
+SHA256sum: 858033f764b241c89f6166f8ecce74e71414f060c92c3c811cf773f524eb1400
+Description:  MediaTek MT7663u wireless driver
+
+Package: kmod-mt76
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mt76-core, kmod-mt76x2, kmod-mt7603
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: kmod-mt76_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 915
+SHA256sum: f2a64c87fbc83fff7d0c5acf7253df457b4fc6cb713329f3d5ab91e80898e830
+Description:  MediaTek MT76x2/MT7603 wireless driver (metapackage)
+
+Package: kmod-mt76x0-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76x02-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 194560
+Filename: kmod-mt76x0-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 82977
+SHA256sum: c3af9d3547d2529666664e42b80d106b4e2c3c4b5aa3a1a945ae2a879e7e1ebf
+Description:  MediaTek MT76x0 wireless driver common code
+
+Package: kmod-mt76x02-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 184320
+Filename: kmod-mt76x02-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 60648
+SHA256sum: 89ccc0d1408f3e3bdc504bc3f6053acac3800f12b398a23b8265f82e625a7c60
+Description:  MediaTek MT76x0/MT76x2 wireless driver common code
+
+Package: kmod-mt76x02-usb
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-usb, kmod-mt76x02-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: kmod-mt76x02-usb_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 25679
+SHA256sum: aa2098d834e4919732ebb1730e0ec5e95efac6b165e05086c53e9d4cbd61d77a
+Description:  MediaTek MT76x0/MT76x2 USB wireless driver common code
+
+Package: kmod-mt76x0e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76x0-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt76x0e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 30186
+SHA256sum: f52082690aea038134c8a3173447f2eae8e9b9f138d6d49b50a6f6198e69225f
+Description:  MediaTek MT76x0E wireless driver
+
+Package: kmod-mt76x0u
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76x0-common, kmod-mt76x02-usb
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt76x0u_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 29514
+SHA256sum: 0a8f38e5ab440c34181f4d744baf3450398e27b6777b024875af286fa4f7db96
+Description:  MediaTek MT76x0U wireless driver
+
+Package: kmod-mt76x2-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-core, kmod-mt76x02-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 194560
+Filename: kmod-mt76x2-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 100011
+SHA256sum: d1d319f8a51e8ee8823e9042542a938fc7a48f2ea8f957f7d022301362be715d
+Description:  MediaTek MT76x2 wireless driver common code
+
+Package: kmod-mt76x2
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76x2-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: kmod-mt76x2_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 35483
+SHA256sum: 4fee4fb5a2b3007bf173b3c9b8d805dab55e502f2b26561d99bc927f687e2b4c
+Description:  MediaTek MT76x2 wireless driver
+
+Package: kmod-mt76x2u
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76x2-common, kmod-mt76x02-usb
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: kmod-mt76x2u_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 34781
+SHA256sum: 0f830e8bc48aa9a4fcd2ca2f0a43881de5aae33d59b61ee09af9b2a49b6a5f18
+Description:  MediaTek MT76x2U wireless driver
+
+Package: kmod-mt7915-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7915e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1525760
+Filename: kmod-mt7915-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 513167
+SHA256sum: f01dfe82f928509e7aaf300a7529e66ec2b98d1c94d727f60cb95894bffda24f
+Description:  MediaTek MT7915 firmware
+
+Package: kmod-mt7915e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-connac, kmod-hwmon-core, kmod-thermal
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 409600
+Filename: kmod-mt7915e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 128966
+SHA256sum: d47328374b05923d4689b6fffdb041ccaa8f2bc85a1bfdcc2c115f9edde864d6
+Description:  MediaTek MT7915e wireless driver
+
+Package: kmod-mt7916-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7915e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2293760
+Filename: kmod-mt7916-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 707647
+SHA256sum: a256e38de62631259688f9860b9d8c4a12b6a48dfae362f542223980e1e3528f
+Description:  MediaTek MT7916 firmware
+
+Package: kmod-mt7921-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt792x-common, kmod-mt7921-firmware, kmod-hwmon-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 348160
+Filename: kmod-mt7921-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 78840
+SHA256sum: 0ccaeddc26803a2a586ab375d3654d3c7f331002621898e34244c4110b23690b
+Description:  MediaTek MT7921 wireless driver common code
+
+Package: kmod-mt7921-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 901120
+Filename: kmod-mt7921-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 512392
+SHA256sum: 94d06fea6e898d790ad274a8aa8e21268ef24fdbb79b5484d040f9f5efd9fa05
+Description:  MediaTek MT7921 firmware
+
+Package: kmod-mt7921e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7921-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102400
+Filename: kmod-mt7921e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 33027
+SHA256sum: 5ceaf02f96c4dbbc73ec2bd69ef9ab05a2847832d26c17e3cd87c7356e7e0879
+Description:  MediaTek MT7921e wireless driver
+
+Package: kmod-mt7921s
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-sdio, kmod-mt7921-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102400
+Filename: kmod-mt7921s_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 31525
+SHA256sum: 37669690454d7a90b780be09501d9d3512d698d9ab5c127cb94cceb716886859
+Description:  MediaTek MT7921S wireless driver
+
+Package: kmod-mt7921u
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt792x-usb, kmod-mt7921-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt7921u_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 28948
+SHA256sum: a144b930ad3fd000b268985c6b858d289bee3f5bdbe00cf2d4fc1bb4dbfdf859
+Description:  MediaTek MT7921U wireless driver
+
+Package: kmod-mt7922-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1167360
+Filename: kmod-mt7922-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 1092362
+SHA256sum: eaffcef9963c4feffa7b2af8a541d7a30d178c56385a8f7a3bfb15d1a9c63bbe
+Description:  MediaTek MT7922 firmware
+
+Package: kmod-mt7925-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt792x-common, kmod-hwmon-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 307200
+Filename: kmod-mt7925-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 97866
+SHA256sum: 7f810fe4d8a12d44bb8ebc0ed1e74fa03a81242ac058cf4d1f4ca81811a2b803
+Description:  MediaTek MT7925 wireless driver common code
+
+Package: kmod-mt7925-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7925e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1310720
+Filename: kmod-mt7925-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 1288715
+SHA256sum: 3113aa49732281503eab83d1a8c08834ed50f3cc3cab38804d012fe3e43aa92d
+Description:  MediaTek MT7925 firmware
+
+Package: kmod-mt7925e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7925-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102400
+Filename: kmod-mt7925e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 32905
+SHA256sum: 4698edf98bcd6a4b8abc29288348ec9e5b7a74da55e4765bbeda81f51690e39a
+Description:  MediaTek MT7925e wireless driver
+
+Package: kmod-mt7925u
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt792x-usb, kmod-mt7925-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: kmod-mt7925u_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 29147
+SHA256sum: 273c6893c24e12f829ed2ce7bc53c94ea244698765a5ab180605ed37c8e3c6ee
+Description:  MediaTek MT7925U wireless driver
+
+Package: kmod-mt792x-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-connac
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 163840
+Filename: kmod-mt792x-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 53502
+SHA256sum: 535a76383650163d40cc5841132b2bb238030ae647d2164771913c9c9cbc5352
+Description:  MediaTek MT792x wireless driver common code
+
+Package: kmod-mt792x-usb
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt792x-common, kmod-mt76-usb
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 61440
+Filename: kmod-mt792x-usb_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 22143
+SHA256sum: db989dbf9b1869d27de02b78ac8a85e56dc54d12a9d80a8589ae973c685cbcb8
+Description:  MediaTek MT792x wireless driver USB code
+
+Package: kmod-mt7992-23-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7996e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2324480
+Filename: kmod-mt7992-23-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 2304632
+SHA256sum: 7dd3fe20f369fd01db0c57e99a5cf9ebe88456d06be99fd802f45898acaf5ba1
+Description:  MediaTek MT7996 firmware (2+3 antenna variant)
+
+Package: kmod-mt7992-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7996e
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2375680
+Filename: kmod-mt7992-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 2345613
+SHA256sum: 6a979ce0a264688f69c4a88ba38fc9aa328159cb3b7180b39b72c2f70c974328
+Description:  MediaTek MT7992 firmware
+
+Package: kmod-mt7996-233-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7996e, kmod-mt7996-firmware-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 3256320
+Filename: kmod-mt7996-233-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 3230803
+SHA256sum: e594bd2d7ce363d80e9ca609c522cbdd9241aed0c250c512aeb2177a905a0b88
+Description:  MediaTek MT7996 firmware (2+3+3 antenna variant)
+
+Package: kmod-mt7996-firmware-common
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 204800
+Filename: kmod-mt7996-firmware-common_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 192835
+SHA256sum: a150f2935e4732da97184ebe4aa6b3c4a83ba767c78d12af2bcab557637ead13
+Description:  MediaTek MT7996 firmware (common files)
+
+Package: kmod-mt7996-firmware
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt7996e, kmod-mt7996-firmware-common
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 3225600
+Filename: kmod-mt7996-firmware_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 3205271
+SHA256sum: 79799084ac95f0914cc05c6bf9393c731c51d59381ee79e4d7064c5ee8881ea8
+Description:  MediaTek MT7996 firmware
+
+Package: kmod-mt7996e
+Version: 6.18.70.2026.01.28~b2fe7f14-r1
+Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-mac80211, kmod-mt76-connac, kmod-hwmon-core
+Source: feeds/base/kernel/mt76
+SourceName: mt76
+License: BSD-3-Clause-Clear
+Section: kernel
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 440320
+Filename: kmod-mt7996e_6.18.70.2026.01.28~b2fe7f14-r1_aarch64_generic.ipk
+Size: 143799
+SHA256sum: 14e3efb850c9b0fbab22389269ac4c78772265b3d17e073d170060390a5bb8c6
+Description:  MediaTek MT7996E wireless driver
 
 Package: kmod-mtd-rw
 Version: 6.18.70.2021.02.28~e8776739-r1
@@ -11082,8 +11786,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: aarch64_generic
 Installed-Size: 81920
 Filename: kmod-nf-nat_6.18.70-r1_aarch64_generic.ipk
-Size: 23233
-SHA256sum: 8914c824d414b641609e44a5fb167d763724d835b866a5f4cfcfb26951305ae8
+Size: 23373
+SHA256sum: c53f06ce1d2d1293125397ff5cdfb0a35d67b6cc9bfb1ed9a0e9681a94ef26d7
 Description:  Netfilter NAT
 
 Package: kmod-nf-nathelper-extra
@@ -11375,8 +12079,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: aarch64_generic
 Installed-Size: 696320
 Filename: kmod-nft-core_6.18.70-r1_aarch64_generic.ipk
-Size: 191376
-SHA256sum: c0a6368db80e3354042f76de42647edd96656cc16723e0d97cade86a904f83a4
+Size: 191287
+SHA256sum: 5d415466f2d2d2a81aad239a79fc2309a88715b10403669b91889faf65416d4a
 Description:  Kernel module support for nftables
 
 Package: kmod-nft-dup-inet
@@ -11441,8 +12145,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: aarch64_generic
 Installed-Size: 51200
 Filename: kmod-nft-nat_6.18.70-r1_aarch64_generic.ipk
-Size: 9270
-SHA256sum: 7627361960f9f2f7a7fc107c40a021c5bf89075d9d5c85fb8a57a697fd96e1d5
+Size: 9253
+SHA256sum: a3e8bd5f7f1f62e74341e9b4c4087b836345caef51d296e58d44bf320e02d87e
 Description:  Netfilter nf_tables NAT support
 
 Package: kmod-nft-netdev
@@ -11475,8 +12179,8 @@ CPE-ID: cpe:/o:linux:linux_kernel
 Architecture: aarch64_generic
 Installed-Size: 40960
 Filename: kmod-nft-offload_6.18.70-r1_aarch64_generic.ipk
-Size: 8599
-SHA256sum: 783a290b340bca3ff6932d8330ad369a5f10fbb564911f61242cac351bd2a7dd
+Size: 8605
+SHA256sum: c7922e0a396de2a8e5cdb3ce64b6e7d9d751b4be6ba408d5b08ac827af5b70da
 Description:  Netfilter nf_tables routing/NAT offload support
 
 Package: kmod-nft-queue
@@ -12878,18 +13582,18 @@ SHA256sum: 1f2c54f6f83c8b855a10cd710cef130c3a11028fe3d05197f3b4390a08033983
 Description:  PPtP support
 
 Package: kmod-psnat
-Version: 6.18.70.0.8.0-r1
+Version: 6.18.70.0.9.0-r1
 Depends: kernel (=6.18.70~460f1ebfe1ab6bb14805942840c0bd25-r1), kmod-nf-conntrack, kmod-nf-nat
 Source: feeds/base/new/openwrt-psnat/openwrt/psnat
 SourceName: psnat
 License: GPL-2.0-only
 Section: kernel
-SourceDateEpoch: 1798121817
+SourceDateEpoch: 1798176991
 Architecture: aarch64_generic
 Installed-Size: 112640
-Filename: kmod-psnat_6.18.70.0.8.0-r1_aarch64_generic.ipk
-Size: 39091
-SHA256sum: 24a403828b2e88e967773f043d61486fb89cade7a88dd22d3372dc844815c535
+Filename: kmod-psnat_6.18.70.0.9.0-r1_aarch64_generic.ipk
+Size: 38833
+SHA256sum: a3a20e0cd736fff7db36b94010bd36ad5d81b31e8aca6d2991d4b6e0e6401ce2
 Description:  Policy-driven IPv4 source NAT hook supporting cross-block port pools (MAP-E),
  dynamic masquerade (PPPoE/DHCP/bypass router), UDP Endpoint-Independent
  Mapping (EIM), and passive TCP+UDP ECMP RTT-aware source port selection.
@@ -19313,14 +20017,14 @@ SourceName: dpdk
 License: BSD-3-Clause
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1798164527
+SourceDateEpoch: 1798185529
 URL: https://www.dpdk.org
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: aarch64_generic
 Installed-Size: 19281920
 Filename: libdpdk_24.07-r1_aarch64_generic.ipk
-Size: 8231144
-SHA256sum: bcb0db04fb982d6a641617356a8983d37068dffe6f61aa9f570b90c873f2deda
+Size: 8240712
+SHA256sum: 8f33626f12d3c9d02091535f4fa8b509030c66a44193f62ce607d4ea206b16e2
 Description:  DPDK is a set of libraries and drivers for fast packet processing.
  It supports many processor architectures and both FreeBSD and Linux.
 
@@ -19447,13 +20151,13 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: libs
-SourceDateEpoch: 1798164527
+SourceDateEpoch: 1798185529
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: aarch64_generic
 Installed-Size: 61440
 Filename: libnuma_2.0.19-r1_aarch64_generic.ipk
-Size: 24866
-SHA256sum: f1a7e0f018547b5788e14111d5bb1197646abd00b5f386a5eae26c4fea9c6dac
+Size: 24878
+SHA256sum: 3f7f72b18f80ab95f7b90d6de28f8479af25b0c356ef58311e52ce72e465ab8e
 Description:  libnuma shared library ("NUMA API") to set NUMA policy in applications.
  The libnuma binary interface is supposed to stay binary compatible.
  Incompatible changes will use new symbol version numbers.
@@ -19719,14 +20423,14 @@ SourceName: numactl
 License: GPL-2.0-or-later
 LicenseFiles: COPYING
 Section: utils
-SourceDateEpoch: 1798164527
+SourceDateEpoch: 1798185529
 URL: https://github.com/numactl/numactl
 Maintainer: Zbynek Kocur <zbynek.kocur@fel.cvut.cz>
 Architecture: aarch64_generic
 Installed-Size: 112640
 Filename: numactl_2.0.19-r1_aarch64_generic.ipk
-Size: 44227
-SHA256sum: fa0564fd2b2cb65ad8646a4de536a23ffe473a98c4550d09df1509931909229a
+Size: 44232
+SHA256sum: 56f9552773d3c7ab4204e800cb6c044997b86469fe20981a2893e326485e0e85
 Description:  Simple NUMA policy support. It consists of a numactl program to
  run other programs with a specific NUMA policy.
 
